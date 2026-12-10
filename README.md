@@ -2,6 +2,12 @@
 
 Mapa interactivo de las 31 estaciones GNSS de la Red Geodésica Nacional Activa de Uruguay (REGNA-ROU).
 
+## Por qué este mapa
+
+La REGNA-ROU (Red Geodésica Nacional Activa de Uruguay) está formada por estaciones GNSS permanentes en todo el país y en la Base Científica Antártica Artigas. Hasta ahora, la información de cada estación estaba en una planilla con muchas columnas de datos técnicos, útil para trabajar pero difícil de consultar de un vistazo. Este mapa interactivo surge de la necesidad de tener una ayuda visual rápida de toda la red: muestra dónde está cada estación y, con un clic, qué receptor y qué antena tiene instalados (con su foto), en qué localidad e institución se encuentra y qué constelaciones rastrea. Así cualquier persona, tenga o no formación técnica, puede entender la red y consultarla en segundos, sin tener que interpretar la planilla.
+
+## Qué muestra
+
 Al tocar una estación se ve:
 
 - localidad, departamento y ubicación;
