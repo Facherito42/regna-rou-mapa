@@ -24,7 +24,7 @@ También se puede abrir `index.html` directamente en el navegador. Es un único 
 
 ## Datos
 
-- **Estaciones:** planilla REGNA-ROU actualizada al 16/11/2026 (coordenadas geodésicas, receptor, antena, ubicación y constelaciones).
+- **Estaciones:** planilla REGNA-ROU actualizada al 14/12/2026 (coordenadas geodésicas, receptor, antena, ubicación y constelaciones).
 - **Límites departamentales y costa:** [Natural Earth](https://www.naturalearthdata.com/), escala 1:10m, de dominio público. Están simplificados para el mapa.
 
 ## Imágenes de los equipos
@@ -39,7 +39,7 @@ Fotos de producto tomadas de fabricantes y distribuidores:
 | CHC P5 / P5E | CHC Navigation (CHC usa la misma imagen para ambos modelos) |
 | CHC C220GR2 | CHC Navigation |
 | ComNav M300 Pro, AT600 | ComNav Technology |
-| Topcon NET-G5, CR-G5 | Aptella (distribuidor Topcon) |
+| Topcon CR-G5 | Aptella (distribuidor Topcon) |
 | Topcon CR-G3 | Hoja de datos de Topcon |
 | Trimble NetR9 | Laser Liquidators |
 | Trimble GNSS-Ti Choke Ring | CSDS (distribuidor Trimble) |
